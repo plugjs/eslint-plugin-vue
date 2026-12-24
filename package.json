@@ -1,6 +1,6 @@
 {
   "name": "@plugjs/eslint-plugin-vue",
-  "version": "0.3.22",
+  "version": "0.3.23",
   "description": "Shared ESLint configurations and extras for Vue",
   "main": "./index.mjs",
   "type": "module",
@@ -10,8 +10,8 @@
     "build": "eslint-check-deprecated-rules && eslint"
   },
   "dependencies": {
-    "@plugjs/eslint-plugin": "^0.7.24",
-    "eslint-plugin-vue": "^10.13.0",
+    "@plugjs/eslint-plugin": "^0.7.25",
+    "eslint-plugin-vue": "^10.14.0",
     "espree": "^11.2.0",
     "vue-eslint-parser": "^10.5.1"
   },
